@@ -1,0 +1,6 @@
+{
+  "name": "Smart PDF",
+  "description": "Professional medical study workspace with PDF annotation, reading, translation, and language-learning tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

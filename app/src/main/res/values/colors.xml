@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="clinnote_splash_bg">#0C304A</color>
+    <color name="clinnote_primary">#0D6E8A</color>
+    <color name="clinnote_accent">#2DD4BF</color>
+</resources>
